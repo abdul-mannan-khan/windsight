@@ -1,0 +1,8306 @@
+{
+ "table": [
+  {
+   "head": "F joint",
+   "brier": 0.056554109592599835,
+   "auroc": 0.7314459700469789
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "brier": 0.05656803985399248,
+   "auroc": 0.7152085692021513
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "brier": 0.05687620605523245,
+   "auroc": 0.7068689349642056
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "brier": 0.057097652207298885,
+   "auroc": 0.728116426031329
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "brier": 0.05709860196126863,
+   "auroc": 0.707183579740991
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "brier": 0.05711642713232049,
+   "auroc": 0.7002520563364473
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "brier": 0.0571270495895839,
+   "auroc": 0.7480041935584544
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "brier": 0.057268456204900946,
+   "auroc": 0.7398701001026007
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "brier": 0.057328257070846204,
+   "auroc": 0.7454667873345443
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "brier": 0.057339866838702125,
+   "auroc": 0.7265890525848012
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "brier": 0.05735164179944539,
+   "auroc": 0.7212386708146754
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "brier": 0.05737917162616118,
+   "auroc": 0.7180172675217434
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "brier": 0.05757337024645638,
+   "auroc": 0.701942108771123
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "brier": 0.0575788375780807,
+   "auroc": 0.7279868254574231
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "brier": 0.05757895377557448,
+   "auroc": 0.7212555102222831
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "brier": 0.05771755137608121,
+   "auroc": 0.7213892224211796
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "brier": 0.05785441335435704,
+   "auroc": 0.7229983476631646
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "brier": 0.05787791089869715,
+   "auroc": 0.7505233687823912
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "brier": 0.05801751794926815,
+   "auroc": 0.7107520724062195
+  },
+  {
+   "head": "F city-only",
+   "brier": 0.05818415960960971,
+   "auroc": 0.7211537127548445
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "brier": 0.05821048255100135,
+   "auroc": 0.7145433992724864
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "brier": 0.05825953879094207,
+   "auroc": 0.7307102907139225
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "brier": 0.058301724789286996,
+   "auroc": 0.699920653895815
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "brier": 0.058334434824951806,
+   "auroc": 0.7076474933138523
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "brier": 0.05834910384164857,
+   "auroc": 0.7187428771549851
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "brier": 0.05844468715076559,
+   "auroc": 0.7275263468587976
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "brier": 0.058511501511259764,
+   "auroc": 0.7015967413763358
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "brier": 0.05860777411455739,
+   "auroc": 0.6983187789023932
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "brier": 0.058630610123913525,
+   "auroc": 0.7461794977335157
+  },
+  {
+   "head": "FH joint [base/last]",
+   "brier": 0.05864833598132739,
+   "auroc": 0.7088312169240938
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "brier": 0.05887273274522465,
+   "auroc": 0.7225224444456949
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "brier": 0.058913217321884946,
+   "auroc": 0.7155521355456917
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "brier": 0.058932185437479606,
+   "auroc": 0.7121276358387156
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "brier": 0.058957617961540955,
+   "auroc": 0.7086498903455632
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "brier": 0.059023719508376725,
+   "auroc": 0.6700819982565887
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "brier": 0.05910757377378998,
+   "auroc": 0.7046371744624073
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "brier": 0.05911767233373257,
+   "auroc": 0.6999480463117718
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "brier": 0.059162806364248324,
+   "auroc": 0.6760536601085658
+  },
+  {
+   "head": "H joint [base/mid]",
+   "brier": 0.05920874245851527,
+   "auroc": 0.6812519756114355
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "brier": 0.059291685501180295,
+   "auroc": 0.7430079137261443
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "brier": 0.05938203030382086,
+   "auroc": 0.7076037017599961
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "brier": 0.059419756292408185,
+   "auroc": 0.622458449881922
+  },
+  {
+   "head": "H city-only [base/last]",
+   "brier": 0.059660410616899424,
+   "auroc": 0.6253732547967381
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "brier": 0.05982033823121275,
+   "auroc": 0.701931432992766
+  },
+  {
+   "head": "H joint [base/mean]",
+   "brier": 0.05983023744003818,
+   "auroc": 0.709378105126997
+  },
+  {
+   "head": "H joint [base/last]",
+   "brier": 0.06013544561236264,
+   "auroc": 0.6438517176342884
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "brier": 0.060573888775146634,
+   "auroc": 0.6470480847536864
+  },
+  {
+   "head": "H joint [base/q3]",
+   "brier": 0.06059218469435305,
+   "auroc": 0.6462951125036013
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "brier": 0.060695355572785804,
+   "auroc": 0.6304078165089967
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "brier": 0.06071510471710249,
+   "auroc": 0.6640062441160942
+  }
+ ],
+ "per": [
+  {
+   "head": "F city-only",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07652745547743345,
+   "auroc": 0.6916249305855775
+  },
+  {
+   "head": "F city-only",
+   "city": "london",
+   "K": 300,
+   "brier": 0.0731465344794817,
+   "auroc": 0.7729686237317795
+  },
+  {
+   "head": "F city-only",
+   "city": "london",
+   "K": 630,
+   "brier": 0.0646351753498692,
+   "auroc": 0.8785946196660482
+  },
+  {
+   "head": "F city-only",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06728245849391727,
+   "auroc": 0.7727687296416939
+  },
+  {
+   "head": "F city-only",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07254130571095611,
+   "auroc": 0.8570150779453106
+  },
+  {
+   "head": "F city-only",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07039183259299145,
+   "auroc": 0.8284879450353675
+  },
+  {
+   "head": "F city-only",
+   "city": "london",
+   "K": 655,
+   "brier": 0.06818708074955696,
+   "auroc": 0.7976223776223776
+  },
+  {
+   "head": "F city-only",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06796967995800883,
+   "auroc": 0.5342955924461436
+  },
+  {
+   "head": "F city-only",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06935149594695406,
+   "auroc": 0.6141384031331777
+  },
+  {
+   "head": "F city-only",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07767313420597287,
+   "auroc": 0.668383615403483
+  },
+  {
+   "head": "F city-only",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07651695227771388,
+   "auroc": 0.6637037037037037
+  },
+  {
+   "head": "F city-only",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07034461413123669,
+   "auroc": 0.6978818283166109
+  },
+  {
+   "head": "F city-only",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05223458490894029,
+   "auroc": 0.7705402119159284
+  },
+  {
+   "head": "F city-only",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04942023956468686,
+   "auroc": 0.625625
+  },
+  {
+   "head": "F city-only",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06953244835985703,
+   "auroc": 0.6679160419790106
+  },
+  {
+   "head": "F city-only",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03633974635102876,
+   "auroc": 0.648197376992552
+  },
+  {
+   "head": "F city-only",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03937205201957811,
+   "auroc": 0.6945076518294241
+  },
+  {
+   "head": "F city-only",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.034408631102631065,
+   "auroc": 0.7341040462427746
+  },
+  {
+   "head": "F city-only",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04210896659199509,
+   "auroc": 0.7733173076923077
+  },
+  {
+   "head": "F city-only",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.050214144662026866,
+   "auroc": 0.6938454627133872
+  },
+  {
+   "head": "F city-only",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.023534398320103806,
+   "auroc": 0.7695924764890282
+  },
+  {
+   "head": "F city-only",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.05363687362558008,
+   "auroc": 0.7102822580645162
+  },
+  {
+   "head": "F city-only",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03286586614050275,
+   "auroc": 0.7211221122112211
+  },
+  {
+   "head": "F joint",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07235203573554587,
+   "auroc": 0.6836154470489242
+  },
+  {
+   "head": "F joint",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07322333168562814,
+   "auroc": 0.7369444784987121
+  },
+  {
+   "head": "F joint",
+   "city": "london",
+   "K": 630,
+   "brier": 0.05269944614091201,
+   "auroc": 0.8827690166975881
+  },
+  {
+   "head": "F joint",
+   "city": "london",
+   "K": 634,
+   "brier": 0.0656312055910364,
+   "auroc": 0.7973941368078176
+  },
+  {
+   "head": "F joint",
+   "city": "london",
+   "K": 639,
+   "brier": 0.05672336082025797,
+   "auroc": 0.8333759263991822
+  },
+  {
+   "head": "F joint",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07300410867308833,
+   "auroc": 0.8003365519239276
+  },
+  {
+   "head": "F joint",
+   "city": "london",
+   "K": 655,
+   "brier": 0.0654701022162266,
+   "auroc": 0.7893706293706294
+  },
+  {
+   "head": "F joint",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06981750449428074,
+   "auroc": 0.6136797732792469
+  },
+  {
+   "head": "F joint",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.0696932785189226,
+   "auroc": 0.6466138843997127
+  },
+  {
+   "head": "F joint",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07831184095042733,
+   "auroc": 0.6466764778023056
+  },
+  {
+   "head": "F joint",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.0755129525145323,
+   "auroc": 0.645925925925926
+  },
+  {
+   "head": "F joint",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07450279344770458,
+   "auroc": 0.7022017837235228
+  },
+  {
+   "head": "F joint",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.054892032742393716,
+   "auroc": 0.7050547159979156
+  },
+  {
+   "head": "F joint",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.0488930921807418,
+   "auroc": 0.595625
+  },
+  {
+   "head": "F joint",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07042130877214556,
+   "auroc": 0.7025487256371814
+  },
+  {
+   "head": "F joint",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03518401095899479,
+   "auroc": 0.7114687087015114
+  },
+  {
+   "head": "F joint",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.04004583453720045,
+   "auroc": 0.7039282400705801
+  },
+  {
+   "head": "F joint",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.033819253137304224,
+   "auroc": 0.6514932562620424
+  },
+  {
+   "head": "F joint",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.042094186370161206,
+   "auroc": 0.7610576923076924
+  },
+  {
+   "head": "F joint",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04688259207407198,
+   "auroc": 0.7466307277628033
+  },
+  {
+   "head": "F joint",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.022752042453004995,
+   "auroc": 0.8710815047021943
+  },
+  {
+   "head": "F joint",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04590899590058577,
+   "auroc": 0.7677419354838709
+  },
+  {
+   "head": "F joint",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.032909210714628934,
+   "auroc": 0.8277227722772277
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.08271375497775546,
+   "auroc": 0.6428966967946266
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07687057876263896,
+   "auroc": 0.7156837739185792
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07126271171255777,
+   "auroc": 0.8116883116883117
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.07487117862664099,
+   "auroc": 0.7547231270358307
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07120338617243128,
+   "auroc": 0.7368387426526961
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07467186686907534,
+   "auroc": 0.7794796119335612
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.0780363618286237,
+   "auroc": 0.7638461538461537
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06761379592785095,
+   "auroc": 0.5819317626093882
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06627313804969674,
+   "auroc": 0.6334153230146916
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.08228991281326227,
+   "auroc": 0.643671817512877
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07521167230053462,
+   "auroc": 0.7287037037037037
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07150877006452401,
+   "auroc": 0.675376254180602
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05510445164674767,
+   "auroc": 0.7447455271842973
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.05360126964908632,
+   "auroc": 0.6664583333333333
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06740829698220056,
+   "auroc": 0.7256371814092953
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.034783876058516246,
+   "auroc": 0.625233266210671
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.04105464406991608,
+   "auroc": 0.672611865247767
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03431145401099098,
+   "auroc": 0.6383670520231214
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.041071314644206575,
+   "auroc": 0.7338942307692309
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.048449511729672844,
+   "auroc": 0.6729559748427674
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.025904026689955045,
+   "auroc": 0.7797805642633229
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04947876009049781,
+   "auroc": 0.6489919354838709
+  },
+  {
+   "head": "F+H city-only [base/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03217304564051113,
+   "auroc": 0.7674917491749176
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07746522469545258,
+   "auroc": 0.6798805348736626
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07386476735686913,
+   "auroc": 0.7613935041616569
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06494685462332932,
+   "auroc": 0.8491999072356216
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06919577291631991,
+   "auroc": 0.7675570032573289
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06702521553201508,
+   "auroc": 0.8523511372348581
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.06787789115621998,
+   "auroc": 0.8188489290493852
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07857459529316287,
+   "auroc": 0.7394405594405594
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06943107264444388,
+   "auroc": 0.6145589144712207
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06655635686896542,
+   "auroc": 0.6702778006362736
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.0760457877189331,
+   "auroc": 0.6996566102526368
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.08054817044513247,
+   "auroc": 0.7546296296296297
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.06697946770529783,
+   "auroc": 0.6842251950947603
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05933217051686545,
+   "auroc": 0.7803543512245962
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.06438544517205205,
+   "auroc": 0.6520833333333333
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07129436013358403,
+   "auroc": 0.7209145427286358
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03304591616599655,
+   "auroc": 0.6863628784582165
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03953243469816874,
+   "auroc": 0.7262796076656476
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03438948350079411,
+   "auroc": 0.7491570327552988
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04746545405528349,
+   "auroc": 0.8183894230769231
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.047420669513584195,
+   "auroc": 0.7044025157232704
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02429050283031788,
+   "auroc": 0.8691222570532915
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04945067665670583,
+   "auroc": 0.707258064516129
+  },
+  {
+   "head": "F+H city-only [base/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.034590476327652886,
+   "auroc": 0.7828382838283827
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07781949080368256,
+   "auroc": 0.7009073076573639
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07320623086018571,
+   "auroc": 0.7714061782630893
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.04897390557631805,
+   "auroc": 0.8911178107606679
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.0620898268493397,
+   "auroc": 0.766644951140065
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06659394920231748,
+   "auroc": 0.8556095067722975
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07410626054875902,
+   "auroc": 0.8162612549475255
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08011065860564134,
+   "auroc": 0.7937062937062936
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06758282473597488,
+   "auroc": 0.6031050422601498
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06602196821193042,
+   "auroc": 0.6457489814651326
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07786198388234644,
+   "auroc": 0.687821927888153
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.08004550201736456,
+   "auroc": 0.7033333333333333
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.06846155822527468,
+   "auroc": 0.6810897435897436
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05366158567245979,
+   "auroc": 0.7386659718603439
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.054461448542249304,
+   "auroc": 0.618125
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06685410493958228,
+   "auroc": 0.7035232383808098
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.033189786837574745,
+   "auroc": 0.6294058888514511
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.037613096104366965,
+   "auroc": 0.6638006818185731
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03245746623723683,
+   "auroc": 0.6517341040462428
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04409112988478964,
+   "auroc": 0.8557692307692307
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04944479394315869,
+   "auroc": 0.6448787061994609
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02611236260721189,
+   "auroc": 0.7980015673981191
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.045586124586639826,
+   "auroc": 0.7389112903225806
+  },
+  {
+   "head": "F+H city-only [base/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.032470878415743996,
+   "auroc": 0.751980198019802
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.0759003657896696,
+   "auroc": 0.6540764741377189
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07753472707975834,
+   "auroc": 0.7146041558875426
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07036392847170944,
+   "auroc": 0.860969387755102
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06820643983756135,
+   "auroc": 0.7319869706840391
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.08216005731805007,
+   "auroc": 0.784564272936366
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07638391719356938,
+   "auroc": 0.77864064364736
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08006146469113298,
+   "auroc": 0.7627972027972029
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06811127567571991,
+   "auroc": 0.5798265812792663
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06737393646582542,
+   "auroc": 0.6322915271512949
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.0744988671483494,
+   "auroc": 0.6566715722344861
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.0767009027268698,
+   "auroc": 0.6732098765432099
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.06890279099427025,
+   "auroc": 0.6644370122630993
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05482627549433307,
+   "auroc": 0.7533437554281744
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04897747620869767,
+   "auroc": 0.6074999999999999
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07107252276230414,
+   "auroc": 0.7078710644677662
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03500398930378987,
+   "auroc": 0.6487634222470857
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.039476255006162836,
+   "auroc": 0.6617139799103436
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03035462452608673,
+   "auroc": 0.6386078998073218
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.0393530723724319,
+   "auroc": 0.7570913461538462
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04952016795444986,
+   "auroc": 0.6887915543575921
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.025393176493635435,
+   "auroc": 0.7307993730407523
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.047788287581498376,
+   "auroc": 0.6564516129032258
+  },
+  {
+   "head": "F+H city-only [base/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03174194257997341,
+   "auroc": 0.7537953795379538
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07527234066931145,
+   "auroc": 0.6707955916349224
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.0782286295006721,
+   "auroc": 0.7509199749011631
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06377204922045275,
+   "auroc": 0.8560412801484231
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06632238899229637,
+   "auroc": 0.7441693811074919
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07504056750254552,
+   "auroc": 0.7788142090467672
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07657514971002134,
+   "auroc": 0.8123961366923387
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08488253688602902,
+   "auroc": 0.7607692307692309
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06720886529360924,
+   "auroc": 0.5715911085819362
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06917894727080752,
+   "auroc": 0.6292810250452975
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07574340453088199,
+   "auroc": 0.7014348785871964
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07378582358251703,
+   "auroc": 0.7508641975308642
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07086123149913963,
+   "auroc": 0.693701226309922
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.06721071450014054,
+   "auroc": 0.7350182386659718
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.052168161515601066,
+   "auroc": 0.6225
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06801265618902014,
+   "auroc": 0.6847826086956522
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.034508156106185225,
+   "auroc": 0.6241973666401489
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.037625784259779076,
+   "auroc": 0.6703365729796839
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03412536946442322,
+   "auroc": 0.6670279383429673
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04217139853044478,
+   "auroc": 0.7754807692307693
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04886338496767293,
+   "auroc": 0.731019766397125
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.024080141128785655,
+   "auroc": 0.7764498432601882
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.0473412229316298,
+   "auroc": 0.6648185483870968
+  },
+  {
+   "head": "F+H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.0328077727359135,
+   "auroc": 0.6024752475247525
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07556923950235073,
+   "auroc": 0.6873581294706822
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07198700200433888,
+   "auroc": 0.7796221566276936
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.05878273576056285,
+   "auroc": 0.8413729128014842
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06506375463420262,
+   "auroc": 0.7856677524429968
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.05555737090672512,
+   "auroc": 0.871709685663174
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07317528101997584,
+   "auroc": 0.8270365277930828
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07403513504073397,
+   "auroc": 0.7723776223776224
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06919958297080626,
+   "auroc": 0.5968159470728914
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06615019241922643,
+   "auroc": 0.6646533035531191
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07461544644433042,
+   "auroc": 0.7123497669855285
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07385871020786351,
+   "auroc": 0.7553086419753087
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07247383043260168,
+   "auroc": 0.6961399108138239
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.057347108433619357,
+   "auroc": 0.7813965607087024
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.049079353970478,
+   "auroc": 0.6939583333333333
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06679486349537427,
+   "auroc": 0.7332833583208396
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03379822038806061,
+   "auroc": 0.6710418546163284
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.04011375479825135,
+   "auroc": 0.7271003982901866
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.032934977049531244,
+   "auroc": 0.729407514450867
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04600835961471781,
+   "auroc": 0.8520432692307692
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04817264356838804,
+   "auroc": 0.7073225516621743
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.028893656371492278,
+   "auroc": 0.8605015673981191
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04804056986449245,
+   "auroc": 0.6965725806451614
+  },
+  {
+   "head": "F+H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03227035166230602,
+   "auroc": 0.7610561056105609
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07893425551377148,
+   "auroc": 0.7001259435650958
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07433614281318794,
+   "auroc": 0.7600177562438377
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.060901682666841976,
+   "auroc": 0.8870593692022264
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.0667430366182949,
+   "auroc": 0.7688599348534202
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.0522684604781509,
+   "auroc": 0.8447482749808332
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07235783562829967,
+   "auroc": 0.841143261984492
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07574427928110536,
+   "auroc": 0.7805594405594406
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06773333146406489,
+   "auroc": 0.5845414580007058
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06678123439341092,
+   "auroc": 0.6618437489543526
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07667982116428285,
+   "auroc": 0.6964066715722345
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07603280131923008,
+   "auroc": 0.7334567901234568
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07162608589377624,
+   "auroc": 0.710005574136009
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05453338694904357,
+   "auroc": 0.755862428348098
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.05120531969844151,
+   "auroc": 0.6621874999999999
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.066494034764881,
+   "auroc": 0.7355322338830586
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.034478157426676474,
+   "auroc": 0.64781085726985
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.04176882810813685,
+   "auroc": 0.7217586049609436
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.033674497855773616,
+   "auroc": 0.6180154142581888
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04187630871686152,
+   "auroc": 0.7850961538461538
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04902267590425073,
+   "auroc": 0.753930817610063
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.023854624561986528,
+   "auroc": 0.8383620689655172
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04788047605079863,
+   "auroc": 0.7158266129032258
+  },
+  {
+   "head": "F+H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03224721544145409,
+   "auroc": 0.8138613861386138
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07902630159847356,
+   "auroc": 0.6950405646083905
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07487437706085569,
+   "auroc": 0.7405810666254702
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07849261895772083,
+   "auroc": 0.8542439703153989
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06904160324611705,
+   "auroc": 0.730358306188925
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06255617683199388,
+   "auroc": 0.8186813186813187
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07096922637185042,
+   "auroc": 0.8110995330228894
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08044236173750752,
+   "auroc": 0.7546853146853146
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.0677584001512336,
+   "auroc": 0.5614811388120898
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.0667240295796034,
+   "auroc": 0.6256253590149471
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07755999215480434,
+   "auroc": 0.6733505028207015
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07436936131006361,
+   "auroc": 0.74
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.0709380538174195,
+   "auroc": 0.7086120401337792
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05547673262757824,
+   "auroc": 0.7047073128365469
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04942596827514477,
+   "auroc": 0.5709375
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.0691807277337281,
+   "auroc": 0.6843328335832084
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.035029939170214755,
+   "auroc": 0.6360085431604512
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03911832989391762,
+   "auroc": 0.6667169717115206
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.033437463980039654,
+   "auroc": 0.6371628131021194
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.042501151794021426,
+   "auroc": 0.7197115384615385
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.046745802843218776,
+   "auroc": 0.7093441150044923
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.023943277954268583,
+   "auroc": 0.7601880877742947
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.0481350967675642,
+   "auroc": 0.6211693548387096
+  },
+  {
+   "head": "F+H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03223181077748042,
+   "auroc": 0.6372937293729374
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07771352674294969,
+   "auroc": 0.6591040014709344
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.08255827071486561,
+   "auroc": 0.6925589280384759
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06200529940324733,
+   "auroc": 0.796672077922078
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.0681901536797553,
+   "auroc": 0.7721824104234527
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07301119845361362,
+   "auroc": 0.6944160490672119
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.08226453479829907,
+   "auroc": 0.739807535441593
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07277625782776988,
+   "auroc": 0.749090909090909
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06669225643900599,
+   "auroc": 0.644059340297319
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06629127139852689,
+   "auroc": 0.6752969777024177
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07768647818477825,
+   "auroc": 0.6505396124601422
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07807687895173902,
+   "auroc": 0.6898148148148149
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07185777869667044,
+   "auroc": 0.7123745819397993
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05343583611985036,
+   "auroc": 0.7608129233976029
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04924068714474383,
+   "auroc": 0.6168750000000001
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07252841427983933,
+   "auroc": 0.7383058470764617
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.034528666830557615,
+   "auroc": 0.6788674207633032
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03891439045370561,
+   "auroc": 0.6835522451088106
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.033574284663310874,
+   "auroc": 0.5808044315992293
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04251787349520974,
+   "auroc": 0.7728365384615384
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.047809797840389086,
+   "auroc": 0.7312443845462714
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.026366278613192,
+   "auroc": 0.7290360501567399
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.045607811644558315,
+   "auroc": 0.7186491935483872
+  },
+  {
+   "head": "F+H joint [base/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.032377266738864076,
+   "auroc": 0.8120462046204621
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07693468618446057,
+   "auroc": 0.683629762363942
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.08018675306567997,
+   "auroc": 0.7369582808942822
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06416095003149797,
+   "auroc": 0.8465329313543598
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06953398333295051,
+   "auroc": 0.7749837133550488
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07269257737622584,
+   "auroc": 0.8013033478149757
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07806360790615298,
+   "auroc": 0.7700856504511344
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08564749619847656,
+   "auroc": 0.7525874125874127
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06669624148999541,
+   "auroc": 0.6797303352421272
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06601773111736174,
+   "auroc": 0.6997319558615033
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07776829908501669,
+   "auroc": 0.6776428746627422
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.0748452488662829,
+   "auroc": 0.7307407407407407
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07381675601401855,
+   "auroc": 0.7209448160535117
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05442823383972502,
+   "auroc": 0.7285044293903075
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04767402246887215,
+   "auroc": 0.6703125
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06944893168622267,
+   "auroc": 0.7126686656671665
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03344649791408122,
+   "auroc": 0.7440597102873149
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03893123059757595,
+   "auroc": 0.7505834169491218
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.034783663292271,
+   "auroc": 0.6828034682080925
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.035201459974840046,
+   "auroc": 0.8239182692307693
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04752865319336872,
+   "auroc": 0.7272012578616354
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.024559853096313426,
+   "auroc": 0.8838166144200627
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.044280424140764385,
+   "auroc": 0.7401209677419355
+  },
+  {
+   "head": "F+H joint [base/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03185673197785686,
+   "auroc": 0.8232673267326733
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07855213969576195,
+   "auroc": 0.6954722412391439
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07491768148055346,
+   "auroc": 0.7555572671215406
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06044095488519504,
+   "auroc": 0.8790004638218923
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.05845542287539931,
+   "auroc": 0.8026058631921824
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.05920180890563375,
+   "auroc": 0.8131229235880398
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07726559424811083,
+   "auroc": 0.791132983743053
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07400282922731319,
+   "auroc": 0.8195104895104894
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06804345390487637,
+   "auroc": 0.6482850732886761
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06724472773982886,
+   "auroc": 0.661100118405282
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07604612400269152,
+   "auroc": 0.6624356144223693
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07548188415545576,
+   "auroc": 0.6877777777777777
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07115574388870001,
+   "auroc": 0.6744007803790413
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05599106714089386,
+   "auroc": 0.7218169185339587
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.05251406382978725,
+   "auroc": 0.6139583333333334
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07371657811351649,
+   "auroc": 0.6996251874062969
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03360528813825318,
+   "auroc": 0.6747324628064156
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03650375038038646,
+   "auroc": 0.6974404991883331
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03267114630098675,
+   "auroc": 0.5684007707129095
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.043881420060007385,
+   "auroc": 0.7752403846153847
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04653765374279417,
+   "auroc": 0.7464061096136568
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.024549382480521353,
+   "auroc": 0.7752742946708464
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04089748408738446,
+   "auroc": 0.7693548387096775
+  },
+  {
+   "head": "F+H joint [base/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03156980148382286,
+   "auroc": 0.814026402640264
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.0770344724604644,
+   "auroc": 0.6478479377933143
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07780094498912517,
+   "auroc": 0.6765010196737243
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06579263873960206,
+   "auroc": 0.8018900742115027
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06839415326370159,
+   "auroc": 0.7422801302931596
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06768862474411913,
+   "auroc": 0.7296831075900844
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.08000297675653813,
+   "auroc": 0.7283707637178234
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08003991599250049,
+   "auroc": 0.7245454545454546
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06698720480988535,
+   "auroc": 0.6754284116533644
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.066811152959444,
+   "auroc": 0.6899224948333523
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07460410560380482,
+   "auroc": 0.6677704194260485
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07299320530500672,
+   "auroc": 0.6891358024691357
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07027425803246336,
+   "auroc": 0.70958751393534
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05346063526871032,
+   "auroc": 0.7621156852527358
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.047009715258461426,
+   "auroc": 0.6152083333333334
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06755185316139403,
+   "auroc": 0.7383808095952024
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03327245389982916,
+   "auroc": 0.6721140644228931
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.0391928264447187,
+   "auroc": 0.6875906075254418
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.034176276320132495,
+   "auroc": 0.598145472061657
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.037876160858758445,
+   "auroc": 0.776201923076923
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.050048516722619514,
+   "auroc": 0.7599955076370171
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02463576760660163,
+   "auroc": 0.7423589341692789
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04755753882888666,
+   "auroc": 0.7173387096774194
+  },
+  {
+   "head": "F+H joint [base/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.031197514806399894,
+   "auroc": 0.7948844884488449
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07597077012657409,
+   "auroc": 0.6654394041908033
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07707171448775207,
+   "auroc": 0.7094183405413439
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06807024590245911,
+   "auroc": 0.8527365491651205
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06933912526638993,
+   "auroc": 0.7625407166123779
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06262557837254605,
+   "auroc": 0.7542167135190392
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07181203192279384,
+   "auroc": 0.7553992374902798
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.0912002202995638,
+   "auroc": 0.7319580419580419
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06645286580637384,
+   "auroc": 0.6374507203048688
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06719487421346389,
+   "auroc": 0.6693007146131383
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07681868501536783,
+   "auroc": 0.6809541329408879
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07443834762473463,
+   "auroc": 0.7016666666666667
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.06937896125510389,
+   "auroc": 0.6732859531772576
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05289360694328889,
+   "auroc": 0.7542122633315963
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.05176808075237681,
+   "auroc": 0.5910416666666667
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07107239245493156,
+   "auroc": 0.7285607196401799
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03315402324127198,
+   "auroc": 0.6919289521470517
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03776186577186871,
+   "auroc": 0.7050592164126767
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03369944579248243,
+   "auroc": 0.6410163776493256
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.033857263647467536,
+   "auroc": 0.8188701923076924
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04641605767578787,
+   "auroc": 0.7661725067385445
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.023252760311075656,
+   "auroc": 0.8244514106583072
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.0445423433779918,
+   "auroc": 0.7563508064516129
+  },
+  {
+   "head": "F+H joint [v1r/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03186024688854569,
+   "auroc": 0.7569306930693069
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07692235163799362,
+   "auroc": 0.6968901428774311
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.0744849380987413,
+   "auroc": 0.7602534588737776
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.056862289372219266,
+   "auroc": 0.8656076066790352
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06691832972962217,
+   "auroc": 0.796742671009772
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.05751191835884741,
+   "auroc": 0.8230258113979043
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.0719802722079768,
+   "auroc": 0.8025956344710834
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08383054018540496,
+   "auroc": 0.7571328671328672
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06609369509545417,
+   "auroc": 0.6636763589002037
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06877227847814903,
+   "auroc": 0.6961078313180459
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07565123899012649,
+   "auroc": 0.7035810645082169
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.08676671136695066,
+   "auroc": 0.7453703703703703
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07226006664224333,
+   "auroc": 0.732232441471572
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05372017485870244,
+   "auroc": 0.7154768108389786
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04836276139985336,
+   "auroc": 0.6195833333333334
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07116664349461924,
+   "auroc": 0.724512743628186
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03306020404254918,
+   "auroc": 0.7197933918389683
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.037609632526315905,
+   "auroc": 0.7303807646855667
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03377958469761093,
+   "auroc": 0.676782273603083
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03279639107222983,
+   "auroc": 0.8086538461538462
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.047185368238656614,
+   "auroc": 0.7136118598382749
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02309103240257436,
+   "auroc": 0.8702978056426333
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.0467267301137738,
+   "auroc": 0.714516129032258
+  },
+  {
+   "head": "F+H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03299675961884778,
+   "auroc": 0.808910891089109
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07555032852814231,
+   "auroc": 0.6824077278548342
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07542573318314257,
+   "auroc": 0.7324114986544888
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07659592369056165,
+   "auroc": 0.8788265306122448
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.0671347536127388,
+   "auroc": 0.7942671009771987
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06402451257569378,
+   "auroc": 0.7970227446971634
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07544712838788403,
+   "auroc": 0.7938586609909754
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08199080318858373,
+   "auroc": 0.7764335664335664
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.0668977551536256,
+   "auroc": 0.6517379376047087
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06684930687638597,
+   "auroc": 0.6946924884579734
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07562499799742203,
+   "auroc": 0.7194628403237675
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07357275830805925,
+   "auroc": 0.7292592592592593
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07072871089748546,
+   "auroc": 0.7266583054626533
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05178780374517456,
+   "auroc": 0.7674135834636095
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04799852873133771,
+   "auroc": 0.6277083333333333
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06894241618528829,
+   "auroc": 0.7520989505247376
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.033903621952644084,
+   "auroc": 0.7285408988309127
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03770520536183201,
+   "auroc": 0.7325757925489889
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.033833163098907285,
+   "auroc": 0.6242774566473989
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03572264907946877,
+   "auroc": 0.8051682692307692
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04782873326142667,
+   "auroc": 0.7752695417789758
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02543624581272513,
+   "auroc": 0.8258228840125392
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04734082305610048,
+   "auroc": 0.7972782258064516
+  },
+  {
+   "head": "F+H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.030850047985404437,
+   "auroc": 0.8488448844884487
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.08039614104448649,
+   "auroc": 0.6710574950048657
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.0771861509691349,
+   "auroc": 0.7077109981551536
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06022190373237952,
+   "auroc": 0.8250231910946197
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06729287858250398,
+   "auroc": 0.7760260586319218
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.0649236849362257,
+   "auroc": 0.7714669051878353
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07470234142640039,
+   "auroc": 0.7618219443342306
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08103783119129436,
+   "auroc": 0.728881118881119
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06695538462101469,
+   "auroc": 0.6390788077672173
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06723611383033279,
+   "auroc": 0.6563873353028097
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07466779192768436,
+   "auroc": 0.7010669610007358
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.0766143256626855,
+   "auroc": 0.7111111111111111
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07203221494140162,
+   "auroc": 0.6996934225195095
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05578637058025561,
+   "auroc": 0.7021886399166233
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.048218953238987304,
+   "auroc": 0.5672916666666666
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06444269076856789,
+   "auroc": 0.7267616191904048
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03388638903407814,
+   "auroc": 0.6829816842770526
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.0388699218381831,
+   "auroc": 0.7043179098078586
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03343139559297202,
+   "auroc": 0.6146435452793835
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.0400903824285004,
+   "auroc": 0.8020432692307692
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04693867975650249,
+   "auroc": 0.7749326145552561
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.024115925649165836,
+   "auroc": 0.8164184952978056
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04683579211010133,
+   "auroc": 0.7439516129032258
+  },
+  {
+   "head": "F+H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03162041778700945,
+   "auroc": 0.8070957095709571
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07733563498314848,
+   "auroc": 0.6663659682832717
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07938374360957762,
+   "auroc": 0.7359697566838682
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.0657782972839202,
+   "auroc": 0.8521567717996289
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.059291251193191626,
+   "auroc": 0.7755048859934854
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06827977085649582,
+   "auroc": 0.818553539483772
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07261918653041993,
+   "auroc": 0.8246664527252403
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.0679843106157969,
+   "auroc": 0.7945454545454546
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06814170387632505,
+   "auroc": 0.5419434006475161
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06651871278078336,
+   "auroc": 0.6306038499614546
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07429073878397899,
+   "auroc": 0.6390728476821192
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07175756349042013,
+   "auroc": 0.691604938271605
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07280236557010615,
+   "auroc": 0.6510590858416946
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.054700200157179905,
+   "auroc": 0.7451797811360084
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.05065840319282975,
+   "auroc": 0.6522916666666667
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06699384123457837,
+   "auroc": 0.7221889055472264
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03363602022091459,
+   "auroc": 0.6443616336845848
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03899258056384818,
+   "auroc": 0.7015465360195653
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03242415312177674,
+   "auroc": 0.6654624277456647
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04771200868805647,
+   "auroc": 0.6653846153846154
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04641585966698743,
+   "auroc": 0.7131626235399819
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02563869572998597,
+   "auroc": 0.695141065830721
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.0505079496017764,
+   "auroc": 0.6304435483870967
+  },
+  {
+   "head": "FH city-only [base/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03232452391639866,
+   "auroc": 0.6874587458745874
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07684087209040029,
+   "auroc": 0.6515189970585665
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07377082800893865,
+   "auroc": 0.7481655393210693
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.05689780889250381,
+   "auroc": 0.8392857142857143
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06369691784586201,
+   "auroc": 0.750097719869707
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06465113960155079,
+   "auroc": 0.8570150779453105
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07449431197514139,
+   "auroc": 0.8151937226089159
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.06254584587771082,
+   "auroc": 0.7563636363636363
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06761627911352815,
+   "auroc": 0.5908149059445927
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.0683031282232519,
+   "auroc": 0.6492232936826405
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.08276379338538217,
+   "auroc": 0.6606573460878097
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07744742441970279,
+   "auroc": 0.6454320987654321
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07062674112875278,
+   "auroc": 0.6988573021181717
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.054271966626977995,
+   "auroc": 0.7484801111690116
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04848838707182178,
+   "auroc": 0.5741666666666667
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07364872617858315,
+   "auroc": 0.6670164917541229
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03539820537522198,
+   "auroc": 0.6912286410575366
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.039677706211724124,
+   "auroc": 0.6873975048293383
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03287777777039265,
+   "auroc": 0.7651734104046243
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03787831262813603,
+   "auroc": 0.7617788461538462
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.050672398649928514,
+   "auroc": 0.697663971248877
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.023398792004702216,
+   "auroc": 0.7872257053291536
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04989227130207679,
+   "auroc": 0.686491935483871
+  },
+  {
+   "head": "FH city-only [base/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03386131301941631,
+   "auroc": 0.7851485148514852
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07716205366476556,
+   "auroc": 0.6851810105575792
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07141915154616317,
+   "auroc": 0.7635795535803495
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.061578902487237235,
+   "auroc": 0.8583024118738405
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.05954512640032829,
+   "auroc": 0.77628664495114
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07212526277547887,
+   "auroc": 0.8772041911576796
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.06827251297191658,
+   "auroc": 0.8121500988490555
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.06199576983549026,
+   "auroc": 0.78993006993007
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06852041622249133,
+   "auroc": 0.5322497605996899
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06829647314267963,
+   "auroc": 0.6289697718813695
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07874446671356423,
+   "auroc": 0.6463085602158449
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07671418573406821,
+   "auroc": 0.6187654320987654
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07188592160141194,
+   "auroc": 0.6134336677814938
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05463095004861873,
+   "auroc": 0.7411846447802675
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.048732685914332566,
+   "auroc": 0.64375
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06943233317065298,
+   "auroc": 0.6773613193403298
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03475494350557699,
+   "auroc": 0.6169599491816794
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03974141505677913,
+   "auroc": 0.6891203552366912
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.035187669413213205,
+   "auroc": 0.6946050096339114
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.037798021778425055,
+   "auroc": 0.684375
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.049949359415015715,
+   "auroc": 0.7035040431266847
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.025717149988048377,
+   "auroc": 0.7668495297805643
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04784428398559778,
+   "auroc": 0.7223790322580645
+  },
+  {
+   "head": "FH city-only [base/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03321878973732268,
+   "auroc": 0.7227722772277227
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07868375819163446,
+   "auroc": 0.6750640770642371
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07522275534354174,
+   "auroc": 0.7615124085659438
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.05728709463761343,
+   "auroc": 0.8668831168831168
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06468598377669535,
+   "auroc": 0.7603908794788273
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07410292563189105,
+   "auroc": 0.8705596728852543
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.06994302373637848,
+   "auroc": 0.8144128728223317
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.06494743262585015,
+   "auroc": 0.7664335664335664
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06825541752972679,
+   "auroc": 0.5589497245702816
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06733544215163749,
+   "auroc": 0.6421437887915831
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07988701334413255,
+   "auroc": 0.6494971792985038
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.08428930489701954,
+   "auroc": 0.6893827160493827
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.06948794532744378,
+   "auroc": 0.6647157190635452
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.06421463486125949,
+   "auroc": 0.7583811012680215
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04952506766247734,
+   "auroc": 0.6525
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.069977500448465,
+   "auroc": 0.6494752623688156
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03638210645029297,
+   "auroc": 0.6442090336119788
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.038284530090164165,
+   "auroc": 0.6877690026289662
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.032626310311832656,
+   "auroc": 0.7015895953757226
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.040179555325228565,
+   "auroc": 0.6588942307692307
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04754475786121174,
+   "auroc": 0.6538634321653191
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.025746814113790845,
+   "auroc": 0.7405956112852665
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.050863263099770524,
+   "auroc": 0.7086693548387096
+  },
+  {
+   "head": "FH city-only [base/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03221936355583349,
+   "auroc": 0.7
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07700670384133403,
+   "auroc": 0.6681845155039986
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07372497367935885,
+   "auroc": 0.7438434355479586
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06008513742163797,
+   "auroc": 0.8567949907235621
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06961183204218017,
+   "auroc": 0.7494462540716612
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.0762773482278888,
+   "auroc": 0.8392537694863277
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.0756315295524331,
+   "auroc": 0.7769028950458096
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.06465113899328773,
+   "auroc": 0.7681118881118881
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06823558146193161,
+   "auroc": 0.536352285958715
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06831017285772477,
+   "auroc": 0.6204903661617499
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07634785842242331,
+   "auroc": 0.6564876134412558
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07776979680370187,
+   "auroc": 0.6979012345679012
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07114818784726218,
+   "auroc": 0.6688963210702341
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05526053818381729,
+   "auroc": 0.7095709570957096
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.05790483801148008,
+   "auroc": 0.566875
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06771522173277589,
+   "auroc": 0.6802098950524739
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03441390621875479,
+   "auroc": 0.6610684259168738
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03827195282744675,
+   "auroc": 0.7280083437580812
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.033964779491500376,
+   "auroc": 0.6421001926782273
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04102900115202231,
+   "auroc": 0.7548076923076923
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.050214322555052225,
+   "auroc": 0.6682389937106918
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.025296098583755627,
+   "auroc": 0.7206112852664577
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.0465665500496244,
+   "auroc": 0.6810483870967743
+  },
+  {
+   "head": "FH city-only [v1r/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03150220019620689,
+   "auroc": 0.7029702970297029
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07409415444691837,
+   "auroc": 0.6797989473950098
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07463296748118896,
+   "auroc": 0.773973508670528
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06885310664963581,
+   "auroc": 0.8344155844155844
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06751077411208227,
+   "auroc": 0.7300325732899022
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.05891378754281889,
+   "auroc": 0.8594428826986966
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07308621606359107,
+   "auroc": 0.8196238397761857
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.06558505701740032,
+   "auroc": 0.7999999999999999
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06651472969484933,
+   "auroc": 0.593801276579459
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.0661907738884892,
+   "auroc": 0.6538628095905183
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07504397918028223,
+   "auroc": 0.6751287711552612
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07820074945941388,
+   "auroc": 0.6772839506172839
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07198302407440496,
+   "auroc": 0.677257525083612
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05395478185338897,
+   "auroc": 0.7750564530137224
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04920856019019429,
+   "auroc": 0.64125
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07597994067119271,
+   "auroc": 0.6593703148425788
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.034915367129916025,
+   "auroc": 0.6847081548644794
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.038723608397539286,
+   "auroc": 0.6801989579808428
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03469439147902264,
+   "auroc": 0.7661368015414258
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.037533698083262304,
+   "auroc": 0.7846153846153846
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04921152291309699,
+   "auroc": 0.7333782569631625
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02407605355710482,
+   "auroc": 0.738244514106583
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.0476117746660639,
+   "auroc": 0.6713709677419355
+  },
+  {
+   "head": "FH city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03256874283538665,
+   "auroc": 0.6795379537953795
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07773582448810355,
+   "auroc": 0.6671945412149043
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07719764205585668,
+   "auroc": 0.7523226199887662
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.05314821629783618,
+   "auroc": 0.8820732838589982
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06698777566105282,
+   "auroc": 0.7602605863192183
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.0699048788303076,
+   "auroc": 0.8464094045489394
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07137350337820259,
+   "auroc": 0.8274230817617327
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.073590990482055,
+   "auroc": 0.7732867132867133
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06710524768164414,
+   "auroc": 0.5409934535920592
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.0666575247622109,
+   "auroc": 0.6316999578260672
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07593638581167456,
+   "auroc": 0.6871474123129752
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07402129243432279,
+   "auroc": 0.6788888888888889
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07079537752019371,
+   "auroc": 0.6879877369007804
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05425679614465686,
+   "auroc": 0.7719298245614036
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.049334578772768305,
+   "auroc": 0.6110416666666667
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07014236311493281,
+   "auroc": 0.666416791604198
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03665970958292895,
+   "auroc": 0.6587884004540578
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.037981286730557666,
+   "auroc": 0.7252280953776752
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03319889469274964,
+   "auroc": 0.610067437379576
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.037339479716122254,
+   "auroc": 0.7908653846153846
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.051685843908382656,
+   "auroc": 0.7437106918238994
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.024943361263165025,
+   "auroc": 0.8123040752351097
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.05109678665504443,
+   "auroc": 0.7443548387096774
+  },
+  {
+   "head": "FH city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03322217685344397,
+   "auroc": 0.7184818481848185
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.076433767240316,
+   "auroc": 0.6912437195514812
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07298807230523768,
+   "auroc": 0.7529841676005011
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.0530945517834174,
+   "auroc": 0.8682745825602968
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06645704905512823,
+   "auroc": 0.7527035830618892
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06923731900882361,
+   "auroc": 0.8059033989266547
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.06872392140059402,
+   "auroc": 0.8144593395266047
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.06206794229034709,
+   "auroc": 0.7765034965034965
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06771860846510376,
+   "auroc": 0.5513077594492418
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.0673732384344107,
+   "auroc": 0.5970620017283618
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07750790333879426,
+   "auroc": 0.681383370125092
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07897730634529247,
+   "auroc": 0.6793827160493827
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.06834474653424567,
+   "auroc": 0.6530100334448161
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05463946304288885,
+   "auroc": 0.6651033524405072
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.05052857011636559,
+   "auroc": 0.6395833333333334
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06800020312546348,
+   "auroc": 0.6685157421289355
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.037096692194029654,
+   "auroc": 0.6323936638246667
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03845164580295351,
+   "auroc": 0.6911835486881163
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03411575028772046,
+   "auroc": 0.7189306358381503
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04485962904718096,
+   "auroc": 0.6115384615384615
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.050461576630548455,
+   "auroc": 0.6817160826594788
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.025642330363116705,
+   "auroc": 0.6790752351097179
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.0486205056931335,
+   "auroc": 0.7189516129032258
+  },
+  {
+   "head": "FH city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03233703153825921,
+   "auroc": 0.7745874587458746
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.0758966127824407,
+   "auroc": 0.6311718958957294
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07406439600084797,
+   "auroc": 0.6981380215736829
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06248972776620908,
+   "auroc": 0.8601576994434137
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06901926699976374,
+   "auroc": 0.803127035830619
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07476480746514534,
+   "auroc": 0.7799642218246869
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.08143812066196482,
+   "auroc": 0.7853205484600744
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07546878521562228,
+   "auroc": 0.7703496503496503
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06825415179168819,
+   "auroc": 0.6327571799322492
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06717241120638974,
+   "auroc": 0.6509711154898833
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07672058438112257,
+   "auroc": 0.5974981604120677
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07684918754252881,
+   "auroc": 0.6882716049382716
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07150473444829146,
+   "auroc": 0.6758639910813824
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.054785337410843314,
+   "auroc": 0.7166927219037693
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.048019500331916064,
+   "auroc": 0.6116666666666667
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06762468789357877,
+   "auroc": 0.6568215892053972
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03660236957738474,
+   "auroc": 0.6888244893314461
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.04090448350798893,
+   "auroc": 0.686994568665928
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03390585715021914,
+   "auroc": 0.6197013487475915
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.042253479316965006,
+   "auroc": 0.7021634615384615
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04784511747188385,
+   "auroc": 0.7437106918238995
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02412376900204964,
+   "auroc": 0.7762539184952978
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04409378053138124,
+   "auroc": 0.7461693548387097
+  },
+  {
+   "head": "FH joint [base/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.035110559114304565,
+   "auroc": 0.7805280528052805
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07827154027687173,
+   "auroc": 0.6942338557860052
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07268620038780484,
+   "auroc": 0.7304481407748772
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06146560976269955,
+   "auroc": 0.8580705009276438
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06400088566230705,
+   "auroc": 0.7771986970684039
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06411894668738129,
+   "auroc": 0.8067978533094812
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07190912947892145,
+   "auroc": 0.7872553708298982
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.0673264583181,
+   "auroc": 0.7734265734265734
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06775363514989748,
+   "auroc": 0.6298725317408341
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06934068089546801,
+   "auroc": 0.6726643782735224
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07764721537501901,
+   "auroc": 0.613195977434388
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.08847984988549827,
+   "auroc": 0.6954320987654321
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07142324754281186,
+   "auroc": 0.6740523968784838
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05580540434342886,
+   "auroc": 0.7048810144172313
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.049066404336417485,
+   "auroc": 0.6270833333333332
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06996729900933253,
+   "auroc": 0.7196401799100449
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03291390455550785,
+   "auroc": 0.7072517330913397
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03806484157965003,
+   "auroc": 0.7179724210994749
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03369198139472511,
+   "auroc": 0.6459537572254335
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.049130082508311024,
+   "auroc": 0.723076923076923
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04874147925275767,
+   "auroc": 0.65633423180593
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02677767325733456,
+   "auroc": 0.7543103448275863
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04921401209835984,
+   "auroc": 0.7518145161290323
+  },
+  {
+   "head": "FH joint [base/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.0310446169144255,
+   "auroc": 0.7135313531353136
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07454382085609619,
+   "auroc": 0.7084091368794705
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07049550574507685,
+   "auroc": 0.7735538260278015
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.057260104353536914,
+   "auroc": 0.8811456400742115
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06304985499524432,
+   "auroc": 0.8016938110749185
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06542618412529567,
+   "auroc": 0.8363148479427549
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.070606306324001,
+   "auroc": 0.8074997760170621
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.06713368693956313,
+   "auroc": 0.7662937062937063
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06833473573873289,
+   "auroc": 0.609928439022894
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.07193516603970652,
+   "auroc": 0.6236750016030154
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07671551414216325,
+   "auroc": 0.6114790286975718
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.09571652563916938,
+   "auroc": 0.6774074074074075
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07396828388629083,
+   "auroc": 0.6872909698996654
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05623880922740049,
+   "auroc": 0.6994962654160153
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.0485523981533096,
+   "auroc": 0.6335416666666667
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06997644736031326,
+   "auroc": 0.6961019490254872
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03236714309242329,
+   "auroc": 0.7299282562580804
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.038433753409854686,
+   "auroc": 0.7066145320938483
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03357802135317704,
+   "auroc": 0.6907514450867052
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03880499135562375,
+   "auroc": 0.7504807692307692
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04826313560789076,
+   "auroc": 0.766397124887691
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.024942060417963145,
+   "auroc": 0.7586206896551724
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.06161962438027984,
+   "auroc": 0.7544354838709677
+  },
+  {
+   "head": "FH joint [base/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03626573132449586,
+   "auroc": 0.7620462046204621
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.08112123880524794,
+   "auroc": 0.6942001875975835
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07009684274036776,
+   "auroc": 0.7514340461287384
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.058615802636783766,
+   "auroc": 0.8618970315398886
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06397216803278631,
+   "auroc": 0.8026058631921824
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06047605536997171,
+   "auroc": 0.8309481216457961
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.0670718348302142,
+   "auroc": 0.7972697650504827
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.06911121475421189,
+   "auroc": 0.8001398601398602
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06759585447294124,
+   "auroc": 0.6173050583762311
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06892229636780571,
+   "auroc": 0.645818668526312
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07655832947562448,
+   "auroc": 0.5870738287956832
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07495838813272461,
+   "auroc": 0.6728395061728395
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07007026859054934,
+   "auroc": 0.6212374581939799
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.0550078120872311,
+   "auroc": 0.7295466388744136
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04955490240150441,
+   "auroc": 0.6352083333333334
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06660813523802986,
+   "auroc": 0.7299850074962518
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03514478890915337,
+   "auroc": 0.7113759534210539
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.037655799456235255,
+   "auroc": 0.7062795033635424
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.033469571184037074,
+   "auroc": 0.6632947976878613
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04017608103473951,
+   "auroc": 0.7209134615384616
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.049640457478942225,
+   "auroc": 0.6963162623539982
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.027089387030487338,
+   "auroc": 0.7135579937304075
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04447501721442485,
+   "auroc": 0.7308467741935484
+  },
+  {
+   "head": "FH joint [base/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03367267039781325,
+   "auroc": 0.7297029702970297
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.0734880022336323,
+   "auroc": 0.6689937509699598
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07284460972511601,
+   "auroc": 0.7159672113570323
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.05869665803306164,
+   "auroc": 0.8438079777365491
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06596284153159773,
+   "auroc": 0.7581758957654724
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.055002186459333226,
+   "auroc": 0.7841809353437261
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07018119302435219,
+   "auroc": 0.7559400275147821
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07033202556485799,
+   "auroc": 0.7083916083916083
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06808853004932537,
+   "auroc": 0.6274677897590814
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06885700124042421,
+   "auroc": 0.627698313867025
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.08050450524775757,
+   "auroc": 0.6203090507726269
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07785099600182506,
+   "auroc": 0.6650617283950617
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07108086739090994,
+   "auroc": 0.6744704570791528
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05592994554205017,
+   "auroc": 0.7078339412888657
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.049325306408996315,
+   "auroc": 0.5714583333333334
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06970188456940198,
+   "auroc": 0.7197901049475262
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.034016801503527656,
+   "auroc": 0.6941576620425666
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.038732299770729256,
+   "auroc": 0.7084137489078596
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.035730312709706495,
+   "auroc": 0.634393063583815
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.042751121843298746,
+   "auroc": 0.7709134615384616
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04894802419544764,
+   "auroc": 0.7178796046720576
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.024475516475116716,
+   "auroc": 0.7605799373040752
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.043428028570764145,
+   "auroc": 0.7808467741935483
+  },
+  {
+   "head": "FH joint [v1r/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.032224081179114,
+   "auroc": 0.7412541254125413
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07288030207480971,
+   "auroc": 0.7009465776682703
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.0725967945749766,
+   "auroc": 0.7560631395383067
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.05463095255258502,
+   "auroc": 0.8441558441558441
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06327513392564166,
+   "auroc": 0.7903583061889251
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.057284725406905365,
+   "auroc": 0.8226424738052645
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.0676478362029243,
+   "auroc": 0.8186610721399876
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07082264946050917,
+   "auroc": 0.8012587412587413
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.0686422261845109,
+   "auroc": 0.5846883424347552
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06749480454498298,
+   "auroc": 0.6662692791405662
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07694387682797946,
+   "auroc": 0.6584498405690458
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.0861941267854296,
+   "auroc": 0.7339506172839506
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.0758763373649346,
+   "auroc": 0.680880713489409
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05656243837385749,
+   "auroc": 0.6944589195761681
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04953816411833675,
+   "auroc": 0.6466666666666667
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07333751883753639,
+   "auroc": 0.733583208395802
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.031979976581069006,
+   "auroc": 0.7333709843046601
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03819214383000518,
+   "auroc": 0.7093470328797391
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.034795267332887285,
+   "auroc": 0.6305394990366089
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04152291155359779,
+   "auroc": 0.7105769230769231
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.060217860947858644,
+   "auroc": 0.7358490566037735
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02498246041192367,
+   "auroc": 0.7836990595611284
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04674548904823331,
+   "auroc": 0.7455645161290323
+  },
+  {
+   "head": "FH joint [v1r/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.032149267354361306,
+   "auroc": 0.7617161716171617
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07879251359876305,
+   "auroc": 0.6544738569342674
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07640492949305888,
+   "auroc": 0.7213626960504992
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.05448179787919464,
+   "auroc": 0.8390538033395176
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.07228083520517999,
+   "auroc": 0.7558306188925081
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06580800334796234,
+   "auroc": 0.7913365704063379
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07184188732203592,
+   "auroc": 0.7780109784417593
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07527581740691182,
+   "auroc": 0.7841958041958041
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.0707356566996596,
+   "auroc": 0.6235630377084188
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.0735992906947081,
+   "auroc": 0.6531635616600723
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07523841309464017,
+   "auroc": 0.6606573460878097
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07503675390704134,
+   "auroc": 0.6949382716049383
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07012545667757164,
+   "auroc": 0.6489687848383501
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.055823735164438504,
+   "auroc": 0.7465693937814835
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04852287651708217,
+   "auroc": 0.626875
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07048109717802205,
+   "auroc": 0.73928035982009
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03884180506654095,
+   "auroc": 0.7239592151352253
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.040120144481826985,
+   "auroc": 0.7414182799010227
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03295751996992818,
+   "auroc": 0.641859344894027
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04279027507725158,
+   "auroc": 0.8004807692307693
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04956181338403949,
+   "auroc": 0.7738095238095238
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.024186502421615685,
+   "auroc": 0.8346394984326018
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.044463036307554736,
+   "auroc": 0.7560483870967742
+  },
+  {
+   "head": "FH joint [v1r/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03259923129663978,
+   "auroc": 0.8158415841584159
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07373584262575278,
+   "auroc": 0.6685924191958952
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.0763097315533382,
+   "auroc": 0.7181283270881397
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06624655817308603,
+   "auroc": 0.8387059369202227
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06262993744008119,
+   "auroc": 0.7736807817589576
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06739861815059799,
+   "auroc": 0.7901865576284182
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.075757211631377,
+   "auroc": 0.7766167900107668
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08330252629047136,
+   "auroc": 0.7562237762237762
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06726721891206142,
+   "auroc": 0.6167944941372733
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06750184623461085,
+   "auroc": 0.6401070463729468
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07590916293361023,
+   "auroc": 0.6209222467500612
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.0746380863952739,
+   "auroc": 0.697283950617284
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07244259029010737,
+   "auroc": 0.7074972129319955
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05368760040678635,
+   "auroc": 0.7326732673267328
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.052114964537901584,
+   "auroc": 0.5747916666666666
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06832904385066425,
+   "auroc": 0.6907046476761619
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03586164196763328,
+   "auroc": 0.6999737498653175
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03991694402648482,
+   "auroc": 0.7362081660137488
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03598360212610943,
+   "auroc": 0.6216281310211946
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03973801400811543,
+   "auroc": 0.7401442307692307
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.050299145802572214,
+   "auroc": 0.7228212039532794
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.024542992740271774,
+   "auroc": 0.8158307210031348
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04647717145971762,
+   "auroc": 0.7862903225806452
+  },
+  {
+   "head": "FH joint [v1r/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03193893680129192,
+   "auroc": 0.8052805280528053
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07978141121950642,
+   "auroc": 0.5556453887252679
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07915503356897698,
+   "auroc": 0.5905107306680459
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07746628066521469,
+   "auroc": 0.651669758812616
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06951581692855516,
+   "auroc": 0.6651465798045602
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07489403551442184,
+   "auroc": 0.5530283669818554
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.08421896961590761,
+   "auroc": 0.6581727393878132
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.0748121524675315,
+   "auroc": 0.6509090909090909
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06818459454597278,
+   "auroc": 0.5951451146310213
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06706194302880672,
+   "auroc": 0.6080880853938884
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07618004518633065,
+   "auroc": 0.5825361785626686
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07442648103187484,
+   "auroc": 0.7053086419753086
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07141732727542031,
+   "auroc": 0.6091137123745819
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05758290359680027,
+   "auroc": 0.6482542991141219
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.05132295822311579,
+   "auroc": 0.6793750000000001
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06718653695915584,
+   "auroc": 0.7049475262368816
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.0333024640527396,
+   "auroc": 0.5758915216806098
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03895723194976119,
+   "auroc": 0.6081931411633711
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03308050070256973,
+   "auroc": 0.5163776493256262
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03903892298191251,
+   "auroc": 0.6074519230769231
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.046628768993624926,
+   "auroc": 0.6210691823899371
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.026932688648924022,
+   "auroc": 0.7339341692789969
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04852444012635589,
+   "auroc": 0.5506048387096774
+  },
+  {
+   "head": "H city-only [base/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03251793690520763,
+   "auroc": 0.7122112211221122
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.0767782264241213,
+   "auroc": 0.6200410844567511
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07804792083892749,
+   "auroc": 0.6795358461016927
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07500696326571436,
+   "auroc": 0.7337662337662338
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06990124840869506,
+   "auroc": 0.697198697068404
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07155444280688236,
+   "auroc": 0.7843087145412727
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.0811752508469093,
+   "auroc": 0.7425373099383805
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07734469975067848,
+   "auroc": 0.6190209790209791
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.0710752669312717,
+   "auroc": 0.6579581454301519
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06875511666893547,
+   "auroc": 0.679960444509106
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.0771448493916312,
+   "auroc": 0.6835908756438558
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07173058746480383,
+   "auroc": 0.7637037037037038
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07362724720319186,
+   "auroc": 0.6351727982162766
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.052764083802058125,
+   "auroc": 0.7225985756470383
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04842575842044513,
+   "auroc": 0.6535416666666667
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06596390179424748,
+   "auroc": 0.7166416791604198
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.035568715746848126,
+   "auroc": 0.6904650857767486
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03787357182580902,
+   "auroc": 0.6976429980796097
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03842249133595481,
+   "auroc": 0.7054431599229287
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03788093443851431,
+   "auroc": 0.744951923076923
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.044651035635882526,
+   "auroc": 0.6774483378256962
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02500427871897913,
+   "auroc": 0.8855799373040751
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04864247900862865,
+   "auroc": 0.6538306451612903
+  },
+  {
+   "head": "H city-only [base/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03213512606803989,
+   "auroc": 0.7617161716171617
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07606017911234465,
+   "auroc": 0.6582348664679659
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07570822620876176,
+   "auroc": 0.7073350552580898
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06913791307871382,
+   "auroc": 0.8184137291280149
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06472021724479432,
+   "auroc": 0.7125732899022801
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06807743616835961,
+   "auroc": 0.7744697163301815
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.0787130157683005,
+   "auroc": 0.7360266488187904
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07312344534630827,
+   "auroc": 0.7293706293706294
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06738755553211687,
+   "auroc": 0.633329692941788
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06509232444847844,
+   "auroc": 0.6369491419235312
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.08410471596217683,
+   "auroc": 0.6649497179298505
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07629418512858677,
+   "auroc": 0.6920987654320988
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07043049001588204,
+   "auroc": 0.6158026755852842
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.0551129476254247,
+   "auroc": 0.651902032308494
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.048966071370359375,
+   "auroc": 0.603125
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07219797493504292,
+   "auroc": 0.6916041979010494
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03608149251659938,
+   "auroc": 0.577116668097158
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.037377371373630786,
+   "auroc": 0.5973792952665578
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03305818262393077,
+   "auroc": 0.5457610789980731
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04820726124406248,
+   "auroc": 0.7814903846153846
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.046057783341426406,
+   "auroc": 0.5709793351302785
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02435647134555407,
+   "auroc": 0.7527429467084639
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04526120450283844,
+   "auroc": 0.7012096774193548
+  },
+  {
+   "head": "H city-only [base/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.04521808148401821,
+   "auroc": 0.6963696369636964
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07787850332611507,
+   "auroc": 0.5711213836407277
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.0774751588075056,
+   "auroc": 0.5854762265485544
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07642645576576074,
+   "auroc": 0.736665120593692
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06907453371247957,
+   "auroc": 0.6244951140065147
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07350625428121631,
+   "auroc": 0.6280347559417326
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.0814085628376659,
+   "auroc": 0.6622979431966782
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07392107197067474,
+   "auroc": 0.6626573426573427
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06765882252892218,
+   "auroc": 0.5949752089396422
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06627110557858024,
+   "auroc": 0.60777994116286
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07762756888713103,
+   "auroc": 0.6089036055923474
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.0765233286497681,
+   "auroc": 0.6166666666666667
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07197431986550444,
+   "auroc": 0.5866778149386844
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.053973933515712176,
+   "auroc": 0.6513809275664408
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04914131884069379,
+   "auroc": 0.5777083333333334
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06845503678333577,
+   "auroc": 0.6947526236881558
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.037240829591522036,
+   "auroc": 0.6074550430225479
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.0396362119961041,
+   "auroc": 0.597298734942359
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03247064640368586,
+   "auroc": 0.5279383429672447
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04092990214789513,
+   "auroc": 0.6463942307692306
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04849419885831746,
+   "auroc": 0.6210691823899371
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02433810352665787,
+   "auroc": 0.6359717868338558
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.050715700499977985,
+   "auroc": 0.5629032258064516
+  },
+  {
+   "head": "H city-only [base/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.031512826350162074,
+   "auroc": 0.7079207920792079
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07716429514621732,
+   "auroc": 0.6100220602446836
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.08154784621689136,
+   "auroc": 0.6709546115615171
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06999732450732984,
+   "auroc": 0.7644944341372912
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.07267529979131575,
+   "auroc": 0.6638436482084691
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.08307574193773767,
+   "auroc": 0.652696141068234
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07978251657105313,
+   "auroc": 0.7354019627460964
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08497255401268311,
+   "auroc": 0.6746853146853147
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06601074896862104,
+   "auroc": 0.5873776447795075
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06618565943555964,
+   "auroc": 0.6054325152434504
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07761418427204797,
+   "auroc": 0.6794211429973019
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07862001129122756,
+   "auroc": 0.7564197530864197
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.0706541775282852,
+   "auroc": 0.6279264214046822
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05788076452956445,
+   "auroc": 0.6420010422094842
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04878755345789565,
+   "auroc": 0.6008333333333333
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06876821581699884,
+   "auroc": 0.6367316341829086
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03734707869827356,
+   "auroc": 0.5811849172233904
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03827063609991588,
+   "auroc": 0.6161013995647925
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.032895337232375144,
+   "auroc": 0.572495183044316
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.043167644356592656,
+   "auroc": 0.6973557692307693
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.047750360271844705,
+   "auroc": 0.7322551662174304
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.0266394228152327,
+   "auroc": 0.716692789968652
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.05127444330938727,
+   "auroc": 0.5864919354838709
+  },
+  {
+   "head": "H city-only [v1r/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03211762556132207,
+   "auroc": 0.47128712871287126
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07494081916401664,
+   "auroc": 0.6356748026674448
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07507956755535788,
+   "auroc": 0.719880456340522
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07467666745354164,
+   "auroc": 0.7218228200371057
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.07149175208720228,
+   "auroc": 0.7280781758957655
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06797626489671059,
+   "auroc": 0.8278814209046766
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07663319005658414,
+   "auroc": 0.7633488524113208
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08245013127731506,
+   "auroc": 0.6795804195804196
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06838993872213998,
+   "auroc": 0.625571844206739
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06632122615892382,
+   "auroc": 0.6711896602240118
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07355396684034492,
+   "auroc": 0.708241353936718
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.08074899837844823,
+   "auroc": 0.7664197530864199
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07082947423986866,
+   "auroc": 0.6422798216276477
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.0562501099788095,
+   "auroc": 0.7231196803890916
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04856621950493399,
+   "auroc": 0.713125
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06707682651231117,
+   "auroc": 0.7442278860569717
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.034549575784173676,
+   "auroc": 0.66421660943597
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03903660852294775,
+   "auroc": 0.6948024859094798
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.034832488852179724,
+   "auroc": 0.6868978805394991
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.038964982987144674,
+   "auroc": 0.809375
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.044808056385785326,
+   "auroc": 0.6875561545372866
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.025248448015673705,
+   "auroc": 0.8691222570532915
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04978413194571718,
+   "auroc": 0.6429435483870968
+  },
+  {
+   "head": "H city-only [v1r/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.0327945530832231,
+   "auroc": 0.7323432343234324
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.0764813091149406,
+   "auroc": 0.6580986168647347
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07725457300081547,
+   "auroc": 0.6870250287548157
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.06424542360261806,
+   "auroc": 0.8304730983302412
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.0711511449881294,
+   "auroc": 0.7086644951140064
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07426024315299282,
+   "auroc": 0.7797086634295937
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.06829583607120562,
+   "auroc": 0.7927137179638063
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07799008455446292,
+   "auroc": 0.7202797202797203
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06715284334452813,
+   "auroc": 0.6069762676226217
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06713502955419448,
+   "auroc": 0.6604805934451715
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07568712515830972,
+   "auroc": 0.6589403973509933
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07756060112566285,
+   "auroc": 0.7234567901234567
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07251578291790793,
+   "auroc": 0.677536231884058
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05591727790391477,
+   "auroc": 0.6807364947021018
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.0500067705943411,
+   "auroc": 0.6745833333333333
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06971282373485334,
+   "auroc": 0.7211394302848576
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03384508657508334,
+   "auroc": 0.6106332046648955
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03721100880387743,
+   "auroc": 0.6924031470629067
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.034191069527872285,
+   "auroc": 0.4819364161849711
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04188034165871593,
+   "auroc": 0.6935096153846154
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04805299796260469,
+   "auroc": 0.7488769092542678
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.023942814706939333,
+   "auroc": 0.8405172413793103
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.0486727797247344,
+   "auroc": 0.6768145161290322
+  },
+  {
+   "head": "H city-only [v1r/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.032601566980269975,
+   "auroc": 0.8112211221122112
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.08114575317788814,
+   "auroc": 0.6436905398545146
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.08148834815125251,
+   "auroc": 0.6543678692424315
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.08423280477228073,
+   "auroc": 0.7614795918367347
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.07058033308279213,
+   "auroc": 0.6398697068403909
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06837090163134216,
+   "auroc": 0.7413749041656018
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.0815264419977915,
+   "auroc": 0.7327407644888866
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.08680689204932798,
+   "auroc": 0.6702097902097901
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06686746070181977,
+   "auroc": 0.5683965983730735
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06665954250834091,
+   "auroc": 0.6088116707783248
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07852525560674736,
+   "auroc": 0.6203090507726269
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07610175853002163,
+   "auroc": 0.7379012345679012
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07359035039335612,
+   "auroc": 0.6743311036789298
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.055893854881450336,
+   "auroc": 0.5989230501997569
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04987392578794187,
+   "auroc": 0.5102083333333333
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06835286594548978,
+   "auroc": 0.6325337331334333
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03273956581835661,
+   "auroc": 0.593847672066351
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03899161143098038,
+   "auroc": 0.6061652149191646
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03761370998385716,
+   "auroc": 0.5346820809248555
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.039281424715082,
+   "auroc": 0.5841346153846154
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04487938290466282,
+   "auroc": 0.6693620844564241
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.030023565230676466,
+   "auroc": 0.6876959247648903
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04990745133923848,
+   "auroc": 0.505241935483871
+  },
+  {
+   "head": "H city-only [v1r/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03253997753337658,
+   "auroc": 0.523102310231023
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07958143307017147,
+   "auroc": 0.5986493852051143
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.0780318026874147,
+   "auroc": 0.6056033489096594
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07804917688499644,
+   "auroc": 0.6399582560296846
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.07051353913361287,
+   "auroc": 0.677785016286645
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07509503286091043,
+   "auroc": 0.5152057245080501
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.08627587374459703,
+   "auroc": 0.6281235162105896
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07487700497736176,
+   "auroc": 0.6507692307692308
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06977539472204022,
+   "auroc": 0.6386598175184817
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06643736336441149,
+   "auroc": 0.662712404832234
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07701651932753692,
+   "auroc": 0.6184694628403238
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07498784705735805,
+   "auroc": 0.6756790123456791
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.0729493484786391,
+   "auroc": 0.6631828316610925
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.054523198409614365,
+   "auroc": 0.7517804412020149
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.0515309982961697,
+   "auroc": 0.6239583333333334
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06766013100581539,
+   "auroc": 0.6986506746626687
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03489372461445403,
+   "auroc": 0.6327689317232406
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03928605405620365,
+   "auroc": 0.6428413030591315
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.033622351061172305,
+   "auroc": 0.5274566473988439
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.044276312059150835,
+   "auroc": 0.7451923076923077
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.045183530869042594,
+   "auroc": 0.6873315363881402
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.027344318700848583,
+   "auroc": 0.5501567398119123
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.047072129282326874,
+   "auroc": 0.6439516129032258
+  },
+  {
+   "head": "H joint [base/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03413216442049203,
+   "auroc": 0.7297029702970297
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.08708790407963242,
+   "auroc": 0.6330568280427649
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07993925944461788,
+   "auroc": 0.6769257691785654
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.08423015300216609,
+   "auroc": 0.7304035250463822
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.07453714970400753,
+   "auroc": 0.6900325732899023
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07466837388204456,
+   "auroc": 0.7121134679274214
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.08156670813731512,
+   "auroc": 0.695339687685059
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07505253138862948,
+   "auroc": 0.6511888111888111
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.068401825652091,
+   "auroc": 0.6941223476507995
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06668041688754099,
+   "auroc": 0.70542835474376
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07787828508637415,
+   "auroc": 0.6724307088545499
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07241522869086384,
+   "auroc": 0.7479012345679013
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07231702044884306,
+   "auroc": 0.6884057971014492
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.054870214657278524,
+   "auroc": 0.6988014590932778
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.049508742101735066,
+   "auroc": 0.709375
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.0656848738931099,
+   "auroc": 0.6538230884557721
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.032993789726651374,
+   "auroc": 0.7521658610667475
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.037260595090281616,
+   "auroc": 0.7565639899406736
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.032422891501314215,
+   "auroc": 0.6936416184971098
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03546143309199086,
+   "auroc": 0.8213942307692308
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.045319758293088895,
+   "auroc": 0.6509433962264151
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.025902871117928702,
+   "auroc": 0.8503134796238244
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.05018062456191277,
+   "auroc": 0.6762096774193549
+  },
+  {
+   "head": "H joint [base/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03171481068146025,
+   "auroc": 0.7551155115511551
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07938904340860432,
+   "auroc": 0.6652077872026819
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.0771444503049662,
+   "auroc": 0.7185124300374551
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07428353624686665,
+   "auroc": 0.7962662337662338
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06843167981159541,
+   "auroc": 0.7560912052117263
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07717548107245703,
+   "auroc": 0.7381804242269359
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.08009913144117284,
+   "auroc": 0.7287368236378637
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.0705573464202497,
+   "auroc": 0.775944055944056
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.0671143442195683,
+   "auroc": 0.6458479050436877
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06890952560030705,
+   "auroc": 0.6377122294688967
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07851235045308713,
+   "auroc": 0.6475349521707138
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07500873774485234,
+   "auroc": 0.6712345679012345
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07814564431464885,
+   "auroc": 0.613015607580825
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05723721282505666,
+   "auroc": 0.6911585895431648
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.05172848751478271,
+   "auroc": 0.6116666666666667
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07084819417040754,
+   "auroc": 0.6307346326836581
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.032237358286312884,
+   "auroc": 0.6194634447930235
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03633562001750668,
+   "auroc": 0.6704841975597984
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.0328378273329327,
+   "auroc": 0.4901252408477842
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03300090969142325,
+   "auroc": 0.7463942307692308
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04390275515277375,
+   "auroc": 0.6949685534591196
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02474526795343043,
+   "auroc": 0.6383228840125392
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.0452922537499062,
+   "auroc": 0.7372983870967742
+  },
+  {
+   "head": "H joint [base/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03886391881294268,
+   "auroc": 0.7438943894389439
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.08105932218846058,
+   "auroc": 0.5794092917728983
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07929640939720035,
+   "auroc": 0.5771912530744145
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07972872289710303,
+   "auroc": 0.6556122448979591
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.07015092846627155,
+   "auroc": 0.6304885993485343
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07608247831167023,
+   "auroc": 0.5789675440838231
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.0848129002315346,
+   "auroc": 0.6132093430385321
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.0747677539824634,
+   "auroc": 0.6123076923076922
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06648978035787538,
+   "auroc": 0.6920156722811844
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06538193051007193,
+   "auroc": 0.6874530490689165
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07822196981723846,
+   "auroc": 0.6491292617120432
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07438499656619023,
+   "auroc": 0.6804938271604938
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07130608548805344,
+   "auroc": 0.6569119286510592
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05399523263021713,
+   "auroc": 0.7556018759770714
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.056660177348825246,
+   "auroc": 0.615
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.0677337739393207,
+   "auroc": 0.6991004497751124
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03733689296574817,
+   "auroc": 0.6188550871196291
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.040835572113840486,
+   "auroc": 0.644972755430792
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.034094197575419725,
+   "auroc": 0.5551541425818882
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04583185960200362,
+   "auroc": 0.7423076923076923
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04730861043860211,
+   "auroc": 0.7286612758310872
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02572155596098346,
+   "auroc": 0.5697492163009403
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04865092754486764,
+   "auroc": 0.6231854838709677
+  },
+  {
+   "head": "H joint [base/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03376816963615854,
+   "auroc": 0.699009900990099
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.0811703513760383,
+   "auroc": 0.6104360067469008
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07717048570172652,
+   "auroc": 0.6408919322393631
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07245048982881956,
+   "auroc": 0.7621753246753247
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06943658482334424,
+   "auroc": 0.6630618892508143
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07615678929716879,
+   "auroc": 0.6445182724252492
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07989793836892839,
+   "auroc": 0.6674817356352016
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.0887750225565813,
+   "auroc": 0.6360839160839161
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.0668521919322717,
+   "auroc": 0.6279353803746784
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06665124984663932,
+   "auroc": 0.6508771982641115
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07625985144636538,
+   "auroc": 0.6780721118469462
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07078607212533816,
+   "auroc": 0.7079012345679012
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07319615981732731,
+   "auroc": 0.6079988851727982
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.053651403372641134,
+   "auroc": 0.7380580163279485
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.048894480001665755,
+   "auroc": 0.5777083333333333
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06640701293055819,
+   "auroc": 0.6766116941529235
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03223018250901515,
+   "auroc": 0.6518695201769855
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03727447266558244,
+   "auroc": 0.6764647980647339
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.0336125463868733,
+   "auroc": 0.6221098265895953
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03942883164803583,
+   "auroc": 0.8048076923076923
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.04374491138227102,
+   "auroc": 0.7401168014375561
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02520868646085228,
+   "auroc": 0.7217868338557993
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.045432606942929964,
+   "auroc": 0.6870967741935484
+  },
+  {
+   "head": "H joint [v1r/last]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.032857227271690506,
+   "auroc": 0.6178217821782178
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07695002419335217,
+   "auroc": 0.6660968338413585
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.07583064156894624,
+   "auroc": 0.7294276163850405
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.08023943510737497,
+   "auroc": 0.7722634508348794
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06819867912484802,
+   "auroc": 0.7370684039087948
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.0735685387628444,
+   "auroc": 0.7581139790442116
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07776301503005083,
+   "auroc": 0.757338133696118
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.07499614371425053,
+   "auroc": 0.6646153846153846
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06697757373463349,
+   "auroc": 0.6650699482315657
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06744448122355852,
+   "auroc": 0.7008522472817346
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07579001922572517,
+   "auroc": 0.7205052734854058
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.0739316841745629,
+   "auroc": 0.7737037037037037
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07035155330987346,
+   "auroc": 0.70958751393534
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.058590855001693934,
+   "auroc": 0.6864686468646863
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04920136928331756,
+   "auroc": 0.6208333333333333
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06779906300051795,
+   "auroc": 0.6766116941529235
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03290611547672762,
+   "auroc": 0.7055652225987057
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.039622380885076004,
+   "auroc": 0.7215205269035804
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03308724224018411,
+   "auroc": 0.6801541425818882
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.03454495095708725,
+   "auroc": 0.815625
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.045761099646676885,
+   "auroc": 0.6237646001796945
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.02561392276285634,
+   "auroc": 0.8268025078369906
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04851902055715852,
+   "auroc": 0.6342741935483871
+  },
+  {
+   "head": "H joint [v1r/mean]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.037752456080714175,
+   "auroc": 0.7326732673267327
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.07834055776789488,
+   "auroc": 0.6459251601178307
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.0784481482528081,
+   "auroc": 0.6820345079348269
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.07267244624902958,
+   "auroc": 0.8036873840445269
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06751853840630245,
+   "auroc": 0.7361563517915308
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.07068571049962705,
+   "auroc": 0.7232302581139791
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.07783130607907654,
+   "auroc": 0.7363579250470365
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.0742581240419945,
+   "auroc": 0.7206993006993008
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06786558411962823,
+   "auroc": 0.6503641360319435
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.0665116762743764,
+   "auroc": 0.6936722614781892
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07608949549170475,
+   "auroc": 0.7384105960264901
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07332584068975406,
+   "auroc": 0.7469135802469135
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07286815575415669,
+   "auroc": 0.7030379041248608
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05545714211245702,
+   "auroc": 0.7618551328817093
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04733365653522248,
+   "auroc": 0.641875
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.07008831297715666,
+   "auroc": 0.7326836581709146
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.03449504336031915,
+   "auroc": 0.7179595883924496
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03813502285201215,
+   "auroc": 0.7277712676447335
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.03363359666858321,
+   "auroc": 0.5886319845857418
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04170698113311854,
+   "auroc": 0.7983173076923078
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.0481333369048084,
+   "auroc": 0.7508984725965858
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.026660015171167742,
+   "auroc": 0.7452978056426333
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.05030944466256566,
+   "auroc": 0.7606854838709678
+  },
+  {
+   "head": "H joint [v1r/mid]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.031704717136402764,
+   "auroc": 0.8115511551155116
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "london",
+   "K": 100,
+   "brier": 0.08218499017466463,
+   "auroc": 0.6190040349446709
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "london",
+   "K": 300,
+   "brier": 0.08144040776284417,
+   "auroc": 0.6341581945311897
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "london",
+   "K": 630,
+   "brier": 0.08075557997151243,
+   "auroc": 0.7191558441558441
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "london",
+   "K": 634,
+   "brier": 0.06850858242111349,
+   "auroc": 0.6990228013029316
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "london",
+   "K": 639,
+   "brier": 0.06767428280037158,
+   "auroc": 0.6712241247124968
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "london",
+   "K": 647,
+   "brier": 0.08164021563145865,
+   "auroc": 0.6787057313721897
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "london",
+   "K": 655,
+   "brier": 0.09479389510544753,
+   "auroc": 0.630909090909091
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 100,
+   "brier": 0.06706573341118229,
+   "auroc": 0.6260867309127397
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 300,
+   "brier": 0.06692799737694637,
+   "auroc": 0.6309548749522665
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 646,
+   "brier": 0.07603953575567345,
+   "auroc": 0.7044395388766249
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 648,
+   "brier": 0.07331353887765694,
+   "auroc": 0.712716049382716
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 652,
+   "brier": 0.07698883123841668,
+   "auroc": 0.6479933110367893
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 653,
+   "brier": 0.05560142553564475,
+   "auroc": 0.6406114295640091
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 659,
+   "brier": 0.04883000072865556,
+   "auroc": 0.5360416666666666
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "manhattan",
+   "K": 662,
+   "brier": 0.06796058091876897,
+   "auroc": 0.6764617691154422
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 100,
+   "brier": 0.0339457794348504,
+   "auroc": 0.632939926856813
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 300,
+   "brier": 0.03832395153564294,
+   "auroc": 0.6696069342381933
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 625,
+   "brier": 0.033360353337379044,
+   "auroc": 0.571290944123314
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 650,
+   "brier": 0.04539204484584655,
+   "auroc": 0.7569711538461539
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 651,
+   "brier": 0.046938821419136065,
+   "auroc": 0.7421383647798743
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 656,
+   "brier": 0.0282732435272208,
+   "auroc": 0.7049373040752351
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 657,
+   "brier": 0.04843282537442442,
+   "auroc": 0.6578629032258064
+  },
+  {
+   "head": "H joint [v1r/q3]",
+   "city": "procedural",
+   "K": 670,
+   "brier": 0.03205479130849948,
+   "auroc": 0.7089108910891089
+  }
+ ]
+}

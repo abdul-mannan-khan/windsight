@@ -1,0 +1,182 @@
+{
+ "london_train": {
+  "missions": 2000,
+  "rows": 12630,
+  "available": 9723,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "b0db3271318abf0089a68d4cea7d79ce"
+ },
+ "london_cal": {
+  "missions": 2000,
+  "rows": 12661,
+  "available": 9528,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "f543ea595420d9b78fbbffcd7465e9f3"
+ },
+ "london_test": {
+  "missions": 1000,
+  "rows": 6333,
+  "available": 4730,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "381689f5e1d5c00cdb180a2d50b94252"
+ },
+ "london_t1": {
+  "missions": 333,
+  "rows": 2100,
+  "available": 1622,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "72317aaae16a09f90d7e4141dbb5e484"
+ },
+ "london_t3": {
+  "missions": 100,
+  "rows": 638,
+  "available": 441,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "391a693d0fb8b1318a88772e3bfd3220"
+ },
+ "london_t5u": {
+  "missions": 200,
+  "rows": 1360,
+  "available": 199,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "2c9f49903b2dbeedfe3ed1dad86a5406"
+ },
+ "manhattan_train": {
+  "missions": 2000,
+  "rows": 12369,
+  "available": 9745,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "1d45af4e8e07fd5d970a6acfdff4bf43"
+ },
+ "manhattan_cal": {
+  "missions": 2000,
+  "rows": 12331,
+  "available": 9625,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "a899ddf3eb9f63de52368092e9de309b"
+ },
+ "manhattan_test": {
+  "missions": 1000,
+  "rows": 6170,
+  "available": 4816,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "f880b40883f546a174819815638bd20d"
+ },
+ "manhattan_t1": {
+  "missions": 333,
+  "rows": 2049,
+  "available": 1634,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "9cce556ad5bdcab45cf7f1a11ed17f72"
+ },
+ "manhattan_t3": {
+  "missions": 100,
+  "rows": 615,
+  "available": 449,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "f16c56bf140349b1f320c9d8c88d5fce"
+ },
+ "manhattan_t5u": {
+  "missions": 200,
+  "rows": 1327,
+  "available": 261,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "caab76cd4e53b1fb9198ffc402387964"
+ },
+ "procedural_train": {
+  "missions": 2000,
+  "rows": 12467,
+  "available": 10977,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "60d09a8b80a3b3ebf5ca31cc4fa2cd8b"
+ },
+ "procedural_cal": {
+  "missions": 2000,
+  "rows": 12428,
+  "available": 10916,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "9fee5859b76095931bf7075a79444aee"
+ },
+ "procedural_test": {
+  "missions": 1000,
+  "rows": 6240,
+  "available": 5405,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "78dbaac1e08d36ba253bb2b421e29abf"
+ },
+ "procedural_t1": {
+  "missions": 334,
+  "rows": 2081,
+  "available": 1847,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "96c593c51b170a923648968dc95241f7"
+ },
+ "procedural_t3": {
+  "missions": 100,
+  "rows": 630,
+  "available": 554,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "1eb4753d9826dcace2f91819d6ceea1c"
+ },
+ "procedural_t5u": {
+  "missions": 200,
+  "rows": 1283,
+  "available": 358,
+  "errors": 0,
+  "code_versions": [
+   "9356703d0a5c978d1bae8799ab043116713ad2f4"
+  ],
+  "md5": "2c53d50b067120fdee1eb4cf5a85b7c1"
+ }
+}
