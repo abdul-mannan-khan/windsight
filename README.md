@@ -19,6 +19,7 @@ WindSight adds three parts to a wind-aware route planner for delivery drones:
 | `phaseN/` | all code of the study: missions and folds, candidate routes, belief map, combined rule, re-timing, risk models (LightGBM, image classifier, VLA), calibration and certificate, analysis and tables |
 | `phaseN/vast/` | the job scripts used on rented GPU/CPU machines (kept as run, for the record) |
 | `hil/` | export of routes to the PX4 hardware-in-the-loop rig and comparison of the flights |
+| `hil/airsim/replay_3d.py` | draws a logged flight as a 3-D video of the city (display only) |
 | `docs/TRAINING_TRUST_PROTOCOL.md` | training, stopping and calibration rules for the learned models |
 | `results/readouts/` | summary read-outs (JSON) behind the numbers of the paper |
 
